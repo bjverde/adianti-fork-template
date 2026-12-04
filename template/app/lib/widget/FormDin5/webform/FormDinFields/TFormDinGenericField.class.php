@@ -95,7 +95,6 @@ class TFormDinGenericField
         $this->setValue($value);
         $this->setRequired($boolRequired);
         $this->setPlaceHolder($placeholder);
-        return $this->getAdiantiObj();
     }
     //------------------------------------------------------------------------------    
     /**

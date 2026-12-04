@@ -86,7 +86,6 @@ class TFormDinGridColumnFormatCpfCnpj extends TFormDinGridColumn
                         );
         $this->setName($name);
         $this->setTransformer(array($this, 'format'));
-        return $this->getAdiantiObj();
     }
 
     /**

@@ -88,7 +88,6 @@ class TFormDinEmailField  extends TFormDinTextField
                            ,$placeholder
                         );
         $this->setAlwaysValidate(TRUE); 
-        return $this->getAdiantiObj();
     }
 
     public function setAlwaysValidate($boolAlwaysValidate=true)

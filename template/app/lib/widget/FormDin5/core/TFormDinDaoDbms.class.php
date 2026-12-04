@@ -853,7 +853,7 @@ class TFormDinDaoDbms
 					$data[$rownum]['DATA_TYPE'] = $aTemp[0];
 					$type= substr($row['TYPE'],strpos($row['TYPE'],'('));
 					$type = preg_replace('/(\(|\))/','',$type);
-					@list($length,$precision) = explode(',',$type);
+					[$length,$precision] = array_pad(explode(',',$type), 2, null);
 					
 					// @codeCoverageIgnoreStart
 					if( preg_match('/varchar/i',$aTemp[0]==1) ) {

@@ -113,7 +113,6 @@ class TFormDinHtmlField extends TFormDinGenericField
             }
         }
         parent::__construct($adiantiObj,$id,$label,null,null,null);
-        return $this->getAdiantiObj();
     }
 
     public function add($element){

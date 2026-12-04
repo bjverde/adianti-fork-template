@@ -95,7 +95,6 @@ class TFormDinCnpjField  extends TFormDinMaskField
                            ,$boolSendMask
                         );
         $this->setAlwaysValidate($boolAlwaysValidate); 
-        return $this->getAdiantiObj();
     }
 
     public function setAlwaysValidate($boolAlwaysValidate=true)

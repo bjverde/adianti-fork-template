@@ -104,7 +104,6 @@ class TFormDinTime extends TFormDinGenericField
         $this->setMask($strMaskType);
         $this->setMaxValue($strMaxValue);
         $this->setMinValue($strMinValue);
-        return $this->getAdiantiObj();
     }
 
     public function getMask(){

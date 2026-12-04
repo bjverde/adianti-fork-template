@@ -62,7 +62,7 @@
 class FormDinHelper
 {
 
-    const FORMDIN_VERSION = '5.15.2';
+    const FORMDIN_VERSION = '5.16.0';
     const ADIANTI_MIN_FORMDIN = '8.4.0';
     const GRID_SIMPLE = 'GRID_SIMPLE';
     const GRID_SCREEN_PAGINATION = 'GRID_SCREEN_PAGINATION';

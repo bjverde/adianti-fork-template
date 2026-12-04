@@ -70,7 +70,7 @@ class IpHelper
      */
     public static function calculaPrimeiroUltimoIpCidr($endereco_ip_cidr) {
         // Divide o endereço IP e a máscara de rede
-        list($endereco_ip, $mascara_cidr) = explode('/', $endereco_ip_cidr);
+        [$endereco_ip, $mascara_cidr] = explode('/', $endereco_ip_cidr);
 
         // Calcula a máscara de rede a partir do prefixo CIDR
         $mascara_binaria = ~((1 << (32 - $mascara_cidr)) - 1);

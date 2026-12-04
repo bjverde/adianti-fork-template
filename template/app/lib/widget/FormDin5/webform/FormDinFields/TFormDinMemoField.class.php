@@ -110,7 +110,6 @@ class TFormDinMemoField extends TFormDinGenericField
         $this->setMaxLength($label,$intMaxLength);
         $this->setShowCountChar($boolShowCountChar);
         $this->setAdiantiObjTFull($id,$boolShowCountChar,$intMaxLength);
-        return $this->getAdiantiObj();
     }
 
     public function setAdiantiObjTText($id){

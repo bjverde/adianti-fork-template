@@ -297,6 +297,7 @@ class TFormDinPdoConnection
             $db['pass'] = $this->getPass();
             $db['type'] = $type;
             $db['opts'] = $this->getOpts();
+            $db['file'] = !empty($databese) ? $databese : $name;
         }
         
         $result['database'] = $databese;

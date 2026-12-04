@@ -152,7 +152,6 @@ class TFormDinMapCord extends TFormDinGenericField
         $this->setLabel($label, $boolRequired);
         $this->registerChildFields();
 
-        return $this->getAdiantiObj();
     }
 
     //--------------------------------------------------------------------

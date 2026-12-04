@@ -101,6 +101,5 @@ class TFormDinSwitch extends TFormDinRadio
                             ,null
                             ,null
                             );    
-        return $this->getAdiantiObj();
     }
 }

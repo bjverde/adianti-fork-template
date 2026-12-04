@@ -133,7 +133,6 @@ class TFormDinLogoutTimer extends TFormDinGenericField
         parent::__construct($adiantiObj,$this->getIdDivLogoutTimer(),$label,false,null,null);
         $this->setLabel($label,false);
 
-        return $this->getAdiantiObj();
     }
 
     

@@ -88,7 +88,6 @@ class TFormDinTextField extends TFormDinGenericField
         $adiantiObj = new TEntry($id);
         parent::__construct($adiantiObj,$id,$label,$boolRequired,$value,$placeholder);
         $this->setMaxLength($label,$intMaxLength);
-        return $this->getAdiantiObj();
     }
 
     public function setMaxLength($label,$intMaxLength)

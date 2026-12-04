@@ -125,7 +125,6 @@ class TFormDin
             $bootForm = new BootstrapFormBuilder($strName);
             $boolClientValidation = is_null($boolClientValidation)?false:$boolClientValidation;
             $this->setAdiantiObj( $bootForm, $strName,$strTitle, $boolClientValidation);
-            return $this->getAdiantiObj();
         }
     }
 

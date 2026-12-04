@@ -64,6 +64,5 @@ class TFormDinHiddenField  extends TFormDinGenericField
     {
         $adiantiObj = new THidden($id);
         parent::__construct($adiantiObj,$id,null,$boolRequired,$strValue,null);
-        return $this->getAdiantiObj();
     }
 }

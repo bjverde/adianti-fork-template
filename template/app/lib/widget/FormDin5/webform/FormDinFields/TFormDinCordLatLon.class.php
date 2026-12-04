@@ -102,7 +102,6 @@ class TFormDinCordLatLon extends TFormDinGenericField
         parent::__construct($adiantiObj,$this->getIdDivGeo(),$label,false,null,null);
         $this->setLabel($label,$boolRequired);
 
-        return $this->getAdiantiObj();
     }
     //--------------------------------------------------------------------
     public function setShowFields($showFields)

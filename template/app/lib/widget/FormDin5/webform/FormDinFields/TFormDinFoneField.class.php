@@ -89,7 +89,6 @@ class TFormDinFoneField
             $this->adiantiObj->setValue($strValue);
         }
         $this->setExampleText($strExampleText);
-        return $this->getAdiantiObj();
     }
 
     public function getAdiantiObj(){

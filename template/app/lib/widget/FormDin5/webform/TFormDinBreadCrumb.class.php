@@ -55,7 +55,6 @@ class TFormDinBreadCrumb
         if($boolShowBread){
             $this->adiantiObj->add(new TXMLBreadCrumb('menu.xml', $controller));
         }
-        return $this->getAdiantiObj();
     }
 
     public function getAdiantiObj(){

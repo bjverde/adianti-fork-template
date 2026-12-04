@@ -102,7 +102,6 @@ class TFormDinMaskField extends TFormDinGenericField
         $adiantiObj = new TEntry($id);
         parent::__construct($adiantiObj,$id,$label,$boolRequired,$value,$placeholder);
         $this->setMask($strMask, $boolSendMask);
-        return $this->getAdiantiObj();
     }
 
     public function getMask(){

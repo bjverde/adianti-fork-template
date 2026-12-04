@@ -318,7 +318,7 @@ class TFormDinOption  extends TFormDinGenericField
 				// assumir a primeira e segunda coluna para popular as opções caso não tenha sido informadas
 				if( !isset( $strKeyField ) ){
 					if( !$this->getKeyField() ){
-						list($strKeyField) = array_keys( $mixOptions );
+						[$strKeyField] = array_keys( $mixOptions );
 					}else{
 						// @codeCoverageIgnoreStart
 						$strKeyField = $this->getKeyField();
@@ -329,7 +329,7 @@ class TFormDinOption  extends TFormDinGenericField
 				if( !isset( $strDisplayField ) ) {
 
 					if( !$this->getDisplayField() ){
-						list(, $strDisplayField) = array_keys( $mixOptions );
+						[, $strDisplayField] = array_keys( $mixOptions );
 					} else {
 						// @codeCoverageIgnoreStart
 						$strDisplayField = $this->getDisplayField();

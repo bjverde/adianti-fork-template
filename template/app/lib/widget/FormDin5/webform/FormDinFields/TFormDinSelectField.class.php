@@ -167,7 +167,6 @@ class TFormDinSelectField  extends TFormDinOption
                            ,$strDataColumns        //16: informações extras do banco de dados que deverão ser adicionadas na tag option do campo select
                            ,$enableSearch          //17: FORMDIN5: Define se o campo select terá autocomplete
                         );        
-        return $this->getAdiantiObj();
     }
 
 

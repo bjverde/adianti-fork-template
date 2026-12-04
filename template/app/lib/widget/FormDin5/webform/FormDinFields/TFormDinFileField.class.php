@@ -128,7 +128,6 @@ class TFormDinFileField extends TFormDinGenericField
         $label = is_null($label)?'':$label;
         parent::__construct($adiantiObj,$id,$label,$boolRequired,null,null);
 
-        return $this->getAdiantiObj();
     }
     //---------------------------------------------------------------
     public function setId($id){

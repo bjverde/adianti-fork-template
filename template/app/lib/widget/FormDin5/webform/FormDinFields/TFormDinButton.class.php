@@ -129,7 +129,6 @@ class TFormDinButton {
         $this->setImage($strImage);
         $this->setConfirmMessage($strConfirmMessage);
         $this->setHint($strHint);
-        return $this->getAdiantiObj();
     }
 
     public function setObjForm($objForm)

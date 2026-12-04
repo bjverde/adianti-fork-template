@@ -78,7 +78,6 @@ class TFormDinGridAction
         $this->setActionLabel($actionLabel);
         $this->setActionName($actionName);
         $this->setImage($image);
-        return $this->getAdiantiObj();
     }
     //-------------------------------------------------------------------------
     public function setAdiantiObj($adiantiObj){

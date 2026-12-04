@@ -110,7 +110,6 @@ class TFormDinNumericField extends TFormDinGenericField
         $this->setMinValue($strMinValue);
         $this->setMaxValue($strMaxValue);
         $this->setExampleText($strHint);
-        return $this->getAdiantiObj();
     }
 
     public function getDecimalsSeparator(){

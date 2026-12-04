@@ -140,7 +140,6 @@ class TFormDinGridColumn
             $this->setSortable($boolSortable);
             $this->setVisibility($boolVisivle);
             $this->enableAutoHide($autoHide);
-            return $this->getAdiantiObj();
         }
     }
 	//-------------------------------------------------------------------------------------------

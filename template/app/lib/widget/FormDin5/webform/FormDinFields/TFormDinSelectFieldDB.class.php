@@ -101,7 +101,6 @@ class TFormDinSelectFieldDB extends TFormDinGenericField
         $adiantiObj = new TDBCombo($id, $database, $model, $key, $name, $ordercolumn, $criteria);
         parent::__construct($adiantiObj,$id,$label,$boolRequired,$value,$placeholder);
         $this->enableSearch($enableSearch);
-        return $this->getAdiantiObj();
     }
 
     public function enableSearch($enableSearch)

@@ -149,7 +149,6 @@ class TFormDinMessage {
         $this->setMixMessage($mixMessage);
         $mixMessage = $this->getMixMessage();
         $this->adiantiObj = new TMessage($type,$mixMessage,$action,$title_msg);
-        return $this->adiantiObj;
     }
 
     public function setMixMessage($mixMessage){
